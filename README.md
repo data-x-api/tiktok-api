@@ -2,13 +2,13 @@
 
 **TikTok API · TikTok video search · TikTok comments · TikTok transcripts · TikTok ads · TikTok Shop products**
 
-这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-tiktok-api) 的TikTok接口说明和能直接跑的脚本：19 个接口，一把 Key，按次付费，$0.002 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
+这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-tiktok-api) 的TikTok接口说明和能直接跑的脚本：20 个接口，一把 Key，按次付费，$0.002 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
 
 [免费拿 Key：试用最多 333 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-tiktok-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-tiktok-api) · [接进 AI（MCP）](#接进-aimcp) · [English](#english)
 
 最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
 
-## 全部 19 个接口
+## 全部 20 个接口
 
 ### 广告
 
@@ -63,6 +63,12 @@
 | [TikTok Shop 商品评价](https://dataxapi.com/zh/apis/tiktok/shop/products/reviews/list/?ref=gh-tiktok-api) | 按商品编号取 TikTok Shop 美国站这件商品排在最前的 10 条买家评价：正文、评分、时间、买的规格、晒图。 | $0.002 一次 | `tiktok.shop.products.reviews.list` |
 | [TikTok Shop 商品搜索](https://dataxapi.com/zh/apis/tiktok/shop/products/search/?ref=gh-tiktok-api) | 按搜索词取 TikTok Shop 美国站的商品：标题、现价和原价、评分、已售件数、店铺。 | $0.002 一次 | `tiktok.shop.products.search` |
 | [TikTok Shop 店铺商品](https://dataxapi.com/zh/apis/tiktok/shop/sellers/products/list/?ref=gh-tiktok-api) | 按店铺编号取一页这家 TikTok Shop 美国站店铺在售的商品：标题、现价和原价、评分、评价数、已售件数。 | $0.002 一次 | `tiktok.shop.sellers.products.list` |
+
+### 热榜和趋势
+
+| 接口 | 拿到什么 | 价格 | 编号 |
+|---|---|---|---|
+| [TikTok 热门话题标签](https://dataxapi.com/zh/apis/tiktok/trends/list/?ref=gh-tiktok-api) | 取 TikTok 某个国家最近 7 天或 30 天的热门话题标签前 20 名：名次、标签名、编号、播放数、发布的视频数。 | $0.002 一次 | `tiktok.trends.list` |
 
 ## 真实返回长什么样
 
@@ -182,4 +188,4 @@ No platform account, cookie or QR login. Paid per call from $0.002; errors are n
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 89184f60447002f5、价格版本 49；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-tiktok-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 81e768470ceac4fe、价格版本 59；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-tiktok-api) 为准。</sub>
