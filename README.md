@@ -2,13 +2,13 @@
 
 **TikTok API · TikTok video search · TikTok comments · TikTok transcripts · TikTok ads · TikTok Shop products**
 
-这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-tiktok-api) 的TikTok接口说明和能直接跑的脚本：20 个接口，一把 Key，按次付费，$0.002 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
+这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-tiktok-api) 的TikTok接口说明和能直接跑的脚本：24 个接口，一把 Key，按次付费，$0.001 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
 
 [免费拿 Key：试用最多 333 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-tiktok-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-tiktok-api) · [接进 AI（MCP）](#接进-aimcp) · [English](#english)
 
 最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
 
-## 全部 20 个接口
+## 全部 24 个接口
 
 ### 广告
 
@@ -44,6 +44,7 @@
 | [TikTok 用户搜索](https://dataxapi.com/zh/apis/tiktok/users/search/?ref=gh-tiktok-api) | 按关键词搜索 TikTok 账号，每页 30 个：账号名、显示名、粉丝数、关注数、作品数、获赞数。 | $0.002 一次 | `tiktok.users.search` |
 | [TikTok 用户作品](https://dataxapi.com/zh/apis/tiktok/users/videos/list/?ref=gh-tiktok-api) | 按账号名取一页 TikTok 用户发布的视频，每页 10 条：文案、互动数、发布时间、封面和播放地址，可按最新或最热排。 | $0.002 一次 | `tiktok.users.videos.list` |
 | [TikTok 用户粉丝列表](https://dataxapi.com/zh/apis/tiktok/users/followers/list/?ref=gh-tiktok-api) | 按账号名取一页关注该 TikTok 用户的账号，每页 50 个，从最新关注的开始：账号名、显示名、简介、粉丝数、关注数、作品数、获赞数，以及账号的国家或地区和语言，可看粉丝分布。 | $0.002 一次 | `tiktok.users.followers.list` |
+| [TikTok 用户关注列表](https://dataxapi.com/zh/apis/tiktok/users/following/list/?ref=gh-tiktok-api) | 按账号名取一页这个 TikTok 用户关注的账号，每页 20 个，可往后翻：账号名、显示名、头像、注册时间、粉丝数、关注数、作品数、获赞数、账号的国家或地区。 | $0.002 一次 | `tiktok.users.following.list` |
 
 ### 视频
 
@@ -53,6 +54,7 @@
 | [TikTok 视频详情](https://dataxapi.com/zh/apis/tiktok/videos/get/?ref=gh-tiktok-api) | 按视频编号或链接取一条 TikTok 视频：文案、作者、点赞评论分享收藏播放数、封面和播放地址。 | $0.002 一次 | `tiktok.videos.get` |
 | [TikTok 视频搜索](https://dataxapi.com/zh/apis/tiktok/videos/search/?ref=gh-tiktok-api) | 按关键词搜索 TikTok 视频，每页 30 条，可按相关度、点赞数或发布时间排，可限定发布时间。 | $0.002 一次 | `tiktok.videos.search` |
 | [TikTok 视频字幕](https://dataxapi.com/zh/apis/tiktok/videos/transcript/get/?ref=gh-tiktok-api) | 按视频编号或链接取 TikTok 视频里说的话：全文和带时间的分段，可用 lang 指定字幕语言。 | $0.002 一次 | `tiktok.videos.transcript.get` |
+| [TikTok 推荐流视频](https://dataxapi.com/zh/apis/tiktok/videos/trending/?ref=gh-tiktok-api) | 按国家或地区取一批 TikTok“推荐”（For You）页上推给这个国家用户的视频，约 16 条，不翻页：文案、作者、播放点赞评论分享收藏数、发布时间、时长、话题标签、封面和视频地址。是推荐流的一次抽样，每次不同，不是排行榜。 | $0.0015 一次 | `tiktok.videos.trending` |
 | [TikTok 无水印视频下载地址](https://dataxapi.com/zh/apis/tiktok/videos/media/get/?ref=gh-tiktok-api) | 给一条 TikTok 视频或图文的编号或链接，返回它的全部文件地址：无水印视频的各档清晰度（带宽高、编码、码率、大小和过期时间）、封面、背景音乐，图文另给每张图片。签名里写了过期时间的都给出 expires_at，过期了再调一次即可。 | $0.002 一次 | `tiktok.videos.media.get` |
 
 ### 商城商品
@@ -69,6 +71,13 @@
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
 | [TikTok 热门话题标签](https://dataxapi.com/zh/apis/tiktok/trends/list/?ref=gh-tiktok-api) | 取 TikTok 某个国家最近 7 天或 30 天的热门话题标签前 20 名：名次、标签名、编号、播放数、发布的视频数。 | $0.002 一次 | `tiktok.trends.list` |
+
+### music
+
+| 接口 | 拿到什么 | 价格 | 编号 |
+|---|---|---|---|
+| [TikTok 音乐详情](https://dataxapi.com/zh/apis/tiktok/music/get/?ref=gh-tiktok-api) | 按声音（音乐）编号或音乐页链接取一首 TikTok 声音：名字、作者、时长、专辑、封面，以及 TikTok 计的用它发布的视频数。可以是曲库里的歌，也可以是某条视频的原声。 | $0.001 一次 | `tiktok.music.get` |
+| [TikTok 音乐下的视频](https://dataxapi.com/zh/apis/tiktok/music/videos/list/?ref=gh-tiktok-api) | 按声音（音乐）编号或音乐页链接取一页用这个声音发布的 TikTok 视频，即音乐页上列的视频，一页约 12 条，可往后翻：文案、作者、播放点赞评论分享收藏数、发布时间、时长、话题标签、封面和视频地址。 | $0.001 一次 | `tiktok.music.videos.list` |
 
 ## 真实返回长什么样
 
@@ -182,10 +191,10 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 TikTok API: video search, comments, creators, hashtags, transcripts, the ad library, Creative Center and TikTok Shop, through one key, paid per call.
 
-No platform account, cookie or QR login. Paid per call from $0.002; errors are not charged. Free trial: up to 333 calls, no card. [Get a key](https://dataxapi.com/signin/?button=gh-tiktok-api) · [All endpoints](https://dataxapi.com/apis/?ref=gh-tiktok-api) · MCP: `https://api.dataxapi.com/mcp`.
+No platform account, cookie or QR login. Paid per call from $0.001; errors are not charged. Free trial: up to 333 calls, no card. [Get a key](https://dataxapi.com/signin/?button=gh-tiktok-api) · [All endpoints](https://dataxapi.com/apis/?ref=gh-tiktok-api) · MCP: `https://api.dataxapi.com/mcp`.
 
 ## License
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 81e768470ceac4fe、价格版本 59；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-tiktok-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 19eb75f301ff1b75、价格版本 62；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-tiktok-api) 为准。</sub>
