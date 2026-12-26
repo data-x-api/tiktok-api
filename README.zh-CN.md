@@ -138,31 +138,31 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ### TikTok 数据 API 替代方案：每 1,000 条视频、评论多少钱，逐家对比
 
-TikTok 自己的 Research API 只给非商业的研究机构，创作者、广告主和商业用户都不能申请。用 DataXAPI，按关键词搜视频每次 $0.002、30 条，1,000 条约 $0.068；视频评论每次 50 条，1,000 条 $0.04，不用订阅，也不用 TikTok 账号。其他几家公开的价格，1,000 条视频从约 $0.05 到 $3.7，看套餐和月度额度用不用得满（2026-12-03 读取各家价格页）。
+TikTok 自己的 Research API 只给非商业的研究机构，创作者、广告主和商业用户都不能申请。用 DataXAPI，按关键词搜视频每次 $0.002、30 条，1,000 条约 $0.068；视频评论每次 50 条，1,000 条 $0.04，不用订阅，也不用 TikTok 账号。其他几家公开的价格，1,000 条视频从约 $0.05 到 $3.7，看套餐和月度额度用不用得满（2026-12-03 读取各家价格页）。试用金 $0.1，按所选接口单价扣费，失败不收费。
 
 完整说明：https://dataxapi.com/zh/answers/tiktok-data-api-alternatives-price-per-1000-videos/?ref=gh-tiktok-api
 
 ### TikTok 评论怎么导出 CSV
 
-跑 dataxapi run comments platform=tiktok id=视频编号 pages=10 --out comments.csv。每页 50 条，最多取 500 条，写成 CSV：评论编号、正文、评论者、点赞、回复数、时间。每页 $0.002，共 $0.02。不用你的 TikTok 账号。
+跑 dataxapi run comments platform=tiktok id=视频编号 pages=10 --out comments.csv。每页 50 条，最多取 500 条，写成 CSV：评论编号、正文、评论者、点赞、回复数、时间。每页 $0.002，共 $0.02。不用你的 TikTok 账号。DataXAPI 有多个TikTok接口，一次 $0.001 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/export-tiktok-comments-csv/?ref=gh-tiktok-api
 
 ### TikTok 达人的粉丝数和视频数据怎么批量查？一批账号的粉丝、获赞、近期播放和互动率
 
-把达人的账号名列成一张表，每个账号调一次 tiktok.users.get 取粉丝数、关注数、作品数和获赞数，再调一次 tiktok.users.videos.list 取一页视频（10 条）的播放、点赞、评论和分享；查 100 个达人，资料 $0.2、一页视频 $0.2，不用 TikTok 账号，也不用达人授权。TikTok 官方给品牌找达人的是 TikTok One：在网页里筛出达人，再逐个打开看详情，它的帮助页没有提到导出或 API（2026-12-03 读取）。
+把达人的账号名列成一张表，每个账号调一次 tiktok.users.get 取粉丝数、关注数、作品数和获赞数，再调一次 tiktok.users.videos.list 取一页视频（10 条）的播放、点赞、评论和分享；查 100 个达人，资料 $0.2、一页视频 $0.2，不用 TikTok 账号，也不用达人授权。TikTok 官方给品牌找达人的是 TikTok One：在网页里筛出达人，再逐个打开看详情，它的帮助页没有提到导出或 API（2026-12-03 读取）。DataXAPI 有多个TikTok接口，一次 $0.001 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/tiktok-creators-followers-video-stats-bulk/?ref=gh-tiktok-api
 
 ### 不要卖家授权，怎么用 API 取 TikTok Shop 的商品数据？
 
-不用卖家授权。TikTok Shop 的官方开放接口是给卖家和服务商管理自己店铺用的，要店铺授权；要看任意商品，DataXAPI 按搜索词、商品编号、店铺编号取美国站的商品、价格、评分、销量和评价，每次 $0.002。
+不用卖家授权。TikTok Shop 的官方开放接口是给卖家和服务商管理自己店铺用的，要店铺授权；要看任意商品，DataXAPI 按搜索词、商品编号、店铺编号取美国站的商品、价格、评分、销量和评价，每次 $0.002。DataXAPI 有多个TikTok接口，一次 $0.001 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/tiktok-shop-product-data-api/?ref=gh-tiktok-api
 
 ### TikTok 广告资料库怎么批量查
 
-50 个词各翻 5 页约 3,000 条广告，$0.5：tiktok.ads.search 一页 12 条、$0.002，tiktok.ads.get 补落地页，tiktok.creative_center.ads.search 看某个国家的热门广告。广告库收的是在欧洲投放的广告；热门广告是另一份数据。
+50 个词各翻 5 页约 3,000 条广告，$0.5：tiktok.ads.search 一页 12 条、$0.002，tiktok.ads.get 补落地页，tiktok.creative_center.ads.search 看某个国家的热门广告。广告库收的是在欧洲投放的广告；热门广告是另一份数据。DataXAPI 有多个TikTok接口，一次 $0.001 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/tiktok-ad-library-bulk-search/?ref=gh-tiktok-api
 
@@ -195,4 +195,4 @@ TikTok 自己的 Research API 只给非商业的研究机构，创作者、广�
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 2ab257e9aaf88344、价格版本 161；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-tiktok-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 bcc5f20474afd972、价格版本 169；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-tiktok-api) 为准。</sub>

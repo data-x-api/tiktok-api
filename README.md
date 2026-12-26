@@ -154,37 +154,37 @@ Paste a list of links, or a creator's page, into [bulk-video-transcripts](https:
 
 ### TikTok data API alternatives in 2026: price per 1,000 videos and comments compared
 
-TikTok's own Research API is for non-commercial researchers only: creators, advertisers and commercial users cannot get it. With DataXAPI a keyword search is $0.002 for 30 videos, about $0.068 for 1,000, and a video's comments come 50 a call, $0.04 for 1,000, with no subscription and no TikTok account. The other services' public prices for 1,000 videos run from about $0.05 to $3.7, by plan and by whether a monthly allowance is used in full (each read on its pricing page on 2026-12-03).
+TikTok's own Research API is for non-commercial researchers only: creators, advertisers and commercial users cannot get it. With DataXAPI a keyword search is $0.002 for 30 videos, about $0.068 for 1,000, and a video's comments come 50 a call, $0.04 for 1,000, with no subscription and no TikTok account. The other services' public prices for 1,000 videos run from about $0.05 to $3.7, by plan and by whether a monthly allowance is used in full (each read on its pricing page on 2026-12-03). The $0.1 trial credit is spent at each endpoint’s price. Failed calls are free.
 
 The whole answer: https://dataxapi.com/answers/tiktok-data-api-alternatives-price-per-1000-videos/?ref=gh-tiktok-api
 
 ### How do I export TikTok comments to CSV?
 
-Run dataxapi run comments platform=tiktok id=VIDEO_ID pages=10 --out comments.csv. It takes up to 500 comments at 50 a page, as a CSV of comment ID, text, commenter, likes, replies and time, and comes to $0.02 at $0.002 a page. No TikTok account of yours is used.
+Run dataxapi run comments platform=tiktok id=VIDEO_ID pages=10 --out comments.csv. It takes up to 500 comments at 50 a page, as a CSV of comment ID, text, commenter, likes, replies and time, and comes to $0.02 at $0.002 a page. No TikTok account of yours is used. DataXAPI reads TikTok with 30+ endpoints, from $0.001 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/export-tiktok-comments-csv/?ref=gh-tiktok-api
 
 ### How to look up TikTok creators' followers and video stats in bulk: followers, likes and recent views
 
-List the creators' handles, call tiktok.users.get once for each to get followers, following, video count and likes received, and tiktok.users.videos.list once for the plays, likes, comments and shares of a page of their videos (10); 100 creators come to $0.2 for the profiles and $0.2 for a page of videos each, with no TikTok account and no creator's authorization. TikTok One, TikTok's own place for brands to find creators, filters creators in its web app and opens them one by one, and its help pages mention no export or API (read on 2026-12-03).
+List the creators' handles, call tiktok.users.get once for each to get followers, following, video count and likes received, and tiktok.users.videos.list once for the plays, likes, comments and shares of a page of their videos (10); 100 creators come to $0.2 for the profiles and $0.2 for a page of videos each, with no TikTok account and no creator's authorization. TikTok One, TikTok's own place for brands to find creators, filters creators in its web app and opens them one by one, and its help pages mention no export or API (read on 2026-12-03). DataXAPI reads TikTok with 30+ endpoints, from $0.001 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/tiktok-creators-followers-video-stats-bulk/?ref=gh-tiktok-api
 
 ### TikTok Shop product data API without seller authorization
 
-No seller authorization needed. TikTok Shop's official API is for sellers and their partners to run their own shops, with the shop's authorization. To read any product, DataXAPI gets US-store products by search term, product ID or shop ID, with price, rating, units sold and reviews, at $0.002 a call.
+No seller authorization needed. TikTok Shop's official API is for sellers and their partners to run their own shops, with the shop's authorization. To read any product, DataXAPI gets US-store products by search term, product ID or shop ID, with price, rating, units sold and reviews, at $0.002 a call. DataXAPI reads TikTok with 30+ endpoints, from $0.001 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/tiktok-shop-product-data-api/?ref=gh-tiktok-api
 
 ### How do I search TikTok's Ad Library in bulk?
 
-50 keywords at 5 pages each come to $0.5 for about 3,000 ads: tiktok.ads.search gives 12 ads a page at $0.002, tiktok.ads.get adds an ad's landing page, and tiktok.creative_center.ads.search shows a country's Top Ads. The library covers ads shown in Europe; Top Ads is a separate set.
+50 keywords at 5 pages each come to $0.5 for about 3,000 ads: tiktok.ads.search gives 12 ads a page at $0.002, tiktok.ads.get adds an ad's landing page, and tiktok.creative_center.ads.search shows a country's Top Ads. The library covers ads shown in Europe; Top Ads is a separate set. DataXAPI reads TikTok with 30+ endpoints, from $0.001 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/tiktok-ad-library-bulk-search/?ref=gh-tiktok-api
 
 ### Can ChatGPT read TikTok?
 
-It can once DataXAPI is connected: add DataXAPI's MCP server to ChatGPT as a connector, and ChatGPT can search TikTok, read a video's counts and transcript, and go through its comments.
+It can once DataXAPI is connected: add DataXAPI's MCP server to ChatGPT as a connector, and ChatGPT can search TikTok, read a video's counts and transcript, and go through its comments. DataXAPI reads TikTok with 30+ endpoints, from $0.001 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/can-chatgpt-read-tiktok/?ref=gh-tiktok-api
 
@@ -209,4 +209,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 2ab257e9aaf88344, price book 161; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-tiktok-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog bcc5f20474afd972, price book 169; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-tiktok-api) has the current ones.</sub>
