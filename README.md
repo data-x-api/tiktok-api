@@ -19,6 +19,15 @@ The TikTok API from DataXAPI searches TikTok videos by keyword and reads comment
 | Search the TikTok Ads Library | [`tiktok.ads.search`](https://dataxapi.com/apis/tiktok/ads/search/?ref=gh-tiktok-api) | $0.002 a call |  |
 | What is trending | [`tiktok.trends.list`](https://dataxapi.com/apis/tiktok/trends/list/?ref=gh-tiktok-api) | $0.002 a call |  |
 
+## No code: export free on the site
+
+Open the page, paste a link and save the CSV. **No sign-up**, free, with a daily limit:
+
+- [TikTok comment export](https://dataxapi.com/tools/tiktok-comment-export/?ref=gh-tiktok-api): the first 100
+- [TikTok profile viewer](https://dataxapi.com/tools/tiktok-profile-viewer/?ref=gh-tiktok-api): the latest 30
+
+To export while you browse, use the [browser extension](https://dataxapi.com/tools/browser-extension/?ref=gh-tiktok-api): one click saves comments, posts and search results to Excel, pay per use past the free part.
+
 ## Quick start
 
 [Create a key](https://dataxapi.com/signin/?button=gh-tiktok-api), put it in `DATAXAPI_API_KEY`, then:
@@ -209,4 +218,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 974cce55a7e1570e, price book 184; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-tiktok-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog a9552af8358abaeb, price book 186; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-tiktok-api) has the current ones.</sub>

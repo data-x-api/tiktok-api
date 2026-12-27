@@ -18,6 +18,14 @@
 | TikTok Shop 商品和评价 | [`tiktok.shop.products.search`](https://dataxapi.com/zh/apis/tiktok/shop/products/search/?ref=gh-tiktok-api) | $0.002 一次 | [看教程](https://github.com/data-x-api/dataxapi/blob/main/docs/zh/guides/tiktok-shop-product-reviews.md) |
 | 搜 TikTok 广告库 | [`tiktok.ads.search`](https://dataxapi.com/zh/apis/tiktok/ads/search/?ref=gh-tiktok-api) | $0.002 一次 |  |
 
+## 不写代码：网页上先免费导出
+
+打开网页，贴一条链接就能导出，存成 CSV。**不用注册**，免费，每天次数有限：
+
+- [TikTok 评论导出](https://dataxapi.com/zh/tools/tiktok-comment-export/?ref=gh-tiktok-api)：前 100 条
+
+边看边导，装[浏览器插件](https://dataxapi.com/zh/tools/browser-extension/?ref=gh-tiktok-api)：在网页上点一下，评论、作品和搜索结果存成 Excel，超出免费的部分按次付费。
+
 ## 快速开始
 
 1. [注册拿 Key](https://dataxapi.com/zh/signin/?button=gh-tiktok-api)（`dx_` 开头），放进环境变量：`export DATAXAPI_API_KEY=dx_...`
@@ -195,4 +203,4 @@ TikTok 自己的 Research API 只给非商业的研究机构，创作者、广�
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 974cce55a7e1570e、价格版本 184；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-tiktok-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 a9552af8358abaeb、价格版本 186；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-tiktok-api) 为准。</sub>
