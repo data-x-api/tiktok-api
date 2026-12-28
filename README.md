@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md)
 
 The TikTok API from DataXAPI searches TikTok videos by keyword and reads comments, transcripts, creators, followers, hashtags and sounds as JSON. It also covers TikTok Shop products, the TikTok Ads Library and Creative Center. There are 39 endpoints from $0.001 a call, and you need no TikTok account or developer app. Errors are not charged.
 
-[Get a key](https://dataxapi.com/signin/?button=gh-tiktok-api) ($0.10 of free trial credit, up to 100 calls here, no card) · [All endpoints](https://dataxapi.com/apis/?ref=gh-tiktok-api) · [Prices](https://dataxapi.com/pricing/?ref=gh-tiktok-api) · [Use it from an AI (MCP)](#use-it-in-claude-cursor-or-chatgpt-mcp)
+[Get a key](https://dataxapi.com/signin/?button=gh-tiktok-api) ($0.10 of free trial credit, up to 100 calls here, no card) · [All endpoints](https://dataxapi.com/apis/?ref=gh-tiktok-api) · [Prices](https://dataxapi.com/pricing/?ref=gh-tiktok-api) · [Connect your AI in one command](#let-your-ai-use-it-one-command)
 
 ## What you can do
 
@@ -18,6 +18,20 @@ The TikTok API from DataXAPI searches TikTok videos by keyword and reads comment
 | Search TikTok Shop products | [`tiktok.shop.products.search`](https://dataxapi.com/apis/tiktok/shop/products/search/?ref=gh-tiktok-api) | $0.002 a call | [Read](https://dataxapi.com/guides/tiktok-shop-product-reviews/) |
 | Search the TikTok Ads Library | [`tiktok.ads.search`](https://dataxapi.com/apis/tiktok/ads/search/?ref=gh-tiktok-api) | $0.002 a call |  |
 | What is trending | [`tiktok.trends.list`](https://dataxapi.com/apis/tiktok/trends/list/?ref=gh-tiktok-api) | $0.002 a call |  |
+
+## Let your AI use it: one command
+
+Works for Claude Code, Codex, Cursor and WorkBuddy. [Sign up](https://dataxapi.com/signin/?button=gh-tiktok-api) (free trial, no card), install Node.js 20 or later, open the client once and quit it, then run:
+
+```bash
+npx -y dataxapi@latest connect
+```
+
+Check the code in your browser and approve. There is no key to copy. It backs up your config and adds only the DataXAPI entry; add `--undo` to remove it. Open the client again and ask:
+
+> Find TikTok videos about camping coffee from the last month and tell me which creators keep coming up.
+
+Looking up endpoints and prices is free, so you can have it quote first. For other clients, see [manual setup](#use-it-in-claude-cursor-or-chatgpt-mcp).
 
 ## No code: export free on the site
 
@@ -122,7 +136,7 @@ Every endpoint answers in one shape: a list in `data.items` or one object in `da
 
 ## Use it in Claude, Cursor or ChatGPT (MCP)
 
-Claude Code:
+The one-command way is [above](#let-your-ai-use-it-one-command). To set it up by hand, get a key first. Claude Code:
 
 ```bash
 claude mcp add --transport http --scope user dataxapi https://api.dataxapi.com/mcp --header "Authorization: Bearer $DATAXAPI_API_KEY"
